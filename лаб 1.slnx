@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="лаб 1/лаб 1.vcxproj" />
+  <Project Path="лаб 1/лаб 1.vcxproj" Id="50944784-4437-4cb6-8a4a-fdf715b178ef" />
 </Solution>
